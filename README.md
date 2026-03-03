@@ -189,6 +189,20 @@ Computed monthly and yearly revenue trends using SQL aggregation and window func
 
 ---
 
+## 📊 Sample Outputs
+
+### Executive KPI Overview
+
+![Executive Overview](dashboards/executive_overview.png)
+
+### Risk Segmentation
+
+![Risk Segmentation](dashboards/risk_segmentation.png)
+
+### Patient Clustering
+
+![Clustering Output](dashboards/clustering_output.png)
+
 # 📁 Folder Structure
 
 Healthcare_KPI_Project/
